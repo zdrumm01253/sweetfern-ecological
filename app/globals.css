@@ -330,3 +330,133 @@ footer#get-in-touch{padding:22px 6vw 18px}
 .report-reader .sheet-flipbook-stage img{height:auto;aspect-ratio:612/792}
 
 .stewardship-roof-crop{overflow:hidden}.stewardship-grid .stewardship-roof-crop img{display:block;transform:scale(1.46);transform-origin:center bottom}
+
+/* Assessment connects source material with ongoing landscape care. */
+.stewardship-assessment{padding:80px 6vw;background:#e9ede3;scroll-margin-top:32px}
+.assessment-intro{display:grid;grid-template-columns:1fr 1fr;gap:7vw;margin-bottom:48px}
+.assessment-intro h2{font-size:clamp(40px,5vw,72px);margin-bottom:0}
+.assessment-intro>div>p:not(.eyebrow){font-size:18px;line-height:1.7;margin:0 0 18px}
+.assessment-methods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 7vw}
+.assessment-methods article{border-top:1px solid #b8c4b2;padding-top:26px}
+.assessment-methods h3{font:32px/1.2 Georgia,serif;margin:12px 0 18px}
+.assessment-methods article>p:not(.eyebrow){font-size:16px;line-height:1.75;margin:0}
+.assessment-connections{display:grid;grid-template-columns:1fr 1.6fr;gap:6vw;margin-top:52px;padding:38px;background:#21392b;color:#f4f3ed}
+.assessment-connections h3{font:clamp(32px,3.5vw,46px)/1.15 Georgia,serif;letter-spacing:-1px;margin:0}
+.assessment-connections>div>p:not(.eyebrow){font-size:16px;line-height:1.7;margin:0 0 18px}
+.assessment-connections .assessment-source-note{color:#d1dbc8}
+.assessment-connections .line-link{font-size:15px;line-height:1.5;border-color:#90a382}
+@media(max-width:750px){.stewardship-assessment{padding:54px 6vw}.assessment-intro,.assessment-methods,.assessment-connections{grid-template-columns:1fr;gap:28px}.assessment-intro{margin-bottom:32px}.assessment-intro>div>p:not(.eyebrow){font-size:17px}.assessment-connections{padding:28px 22px;margin-top:36px}}
+
+/* Field observations connect assessment and seasonal care. */
+.field-observations{padding:80px 6vw;scroll-margin-top:28px}
+.field-observations-intro{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:end;margin-bottom:40px}
+.field-observations-intro h2{font-size:clamp(40px,5vw,68px);margin:0}
+.field-observations-intro>p{font-size:18px;line-height:1.7;margin:0;max-width:600px}
+.field-observations-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 32px}
+.field-observations-grid figure{margin:0;min-width:0}
+.field-observations-grid img{display:block;width:100%;height:auto}
+.field-observations-grid figcaption{display:block;padding:22px 0 0}
+.field-observations-grid figcaption .eyebrow{font-size:11px;line-height:1.6;letter-spacing:1.3px;margin:0 0 12px}
+.field-observations-grid h3{font:clamp(26px,2.6vw,34px)/1.18 Georgia,serif;letter-spacing:-.5px;margin:0 0 14px}
+.field-observations-grid figcaption>p:last-child{font-size:16px;line-height:1.7;margin:0;max-width:680px}
+.field-observations--analysis .field-observations-grid figure:first-child{grid-column:1/-1}
+.field-observations--analysis .field-observations-grid figure:first-child figcaption{display:grid;grid-template-columns:1fr 1fr;column-gap:7vw}
+.field-observations--analysis .field-observations-grid figure:first-child figcaption .eyebrow{grid-column:1}
+.field-observations--analysis .field-observations-grid figure:first-child figcaption h3{grid-column:1;margin-bottom:0}
+.field-observations--analysis .field-observations-grid figure:first-child figcaption>p:last-child{grid-column:2;grid-row:1/3}
+.field-observations--stewardship .field-observations-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.field-observations--stewardship .field-observations-grid img{aspect-ratio:3/4;object-fit:cover}
+.field-observations-grid .field-observations-feature{grid-column:1/-1;margin-bottom:14px}
+.field-observations--stewardship .field-observations-feature img{aspect-ratio:16/9;object-position:center 60%}
+.field-observations-feature figcaption{display:grid;grid-template-columns:1fr 1fr;column-gap:7vw}
+.field-observations-feature figcaption .eyebrow{grid-column:1}
+.field-observations-feature figcaption h3{grid-column:1;margin-bottom:0}
+.field-observations-feature figcaption>p:last-child{grid-column:2;grid-row:1/3}
+.field-observations>.line-link{margin-top:34px;line-height:1.6}
+@media(max-width:700px){.field-observations-feature figcaption{display:block}.field-observations-feature figcaption h3{margin-bottom:14px}.field-observations-grid .field-observations-feature{margin-bottom:0}}
+@media(max-width:700px){.field-observations{padding:54px 6vw}.field-observations-intro{grid-template-columns:1fr;gap:24px;margin-bottom:30px}.field-observations-intro>p{font-size:17px}.field-observations-grid,.field-observations--stewardship .field-observations-grid{grid-template-columns:1fr;gap:34px}.field-observations--analysis .field-observations-grid figure:first-child figcaption{display:block}.field-observations--analysis .field-observations-grid figure:first-child figcaption h3{margin-bottom:14px}.field-observations--analysis .field-observations-grid figure:first-child img{aspect-ratio:2/1;object-fit:cover}.field-observations--stewardship .field-observations-grid figure:first-child img{aspect-ratio:4/3}.field-observations-grid h3{font-size:28px}}
+
+/* Landscape assessment map reader. */
+.analysis-atlas{padding:84px 6vw;background:#e3e8dc;scroll-margin-top:24px}
+.atlas-intro{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:start;margin-bottom:36px}
+.atlas-intro h2{font-size:clamp(40px,5vw,66px);margin:0}
+.atlas-intro>div>p:not(.eyebrow){font-size:18px;line-height:1.7;margin-bottom:18px}
+.atlas-groups{display:flex;flex-wrap:wrap;gap:8px;padding:22px 0;border-top:1px solid #b0bda8;border-bottom:1px solid #b0bda8}
+.atlas-groups button{padding:12px 18px;border:1px solid #a5b39b;border-radius:28px;background:transparent;color:inherit;font-size:14px;min-height:44px}
+.atlas-groups button[aria-pressed=true]{background:#21392b;border-color:#21392b;color:#fff}
+.atlas-choices{display:flex;flex-wrap:wrap;gap:10px 24px;padding:16px 0 24px}
+.atlas-choices button{background:transparent;color:#4a6043;padding:10px 0;font-size:14px;border-bottom:2px solid transparent;min-height:44px;text-align:left}
+.atlas-choices button[aria-pressed=true]{border-color:#21392b;color:#21392b}
+.atlas-current{min-width:0}
+.atlas-map-heading{display:flex;justify-content:space-between;gap:24px;align-items:end;margin:6px 0 22px}
+.atlas-map-heading .eyebrow{margin-bottom:8px}
+.atlas-map-heading h3{font:clamp(30px,3.5vw,45px)/1.15 Georgia,serif;letter-spacing:-1px;margin:0}
+.atlas-map-heading>button{background:transparent;color:inherit;flex-shrink:0;padding:10px 0}
+.atlas-current figure{margin:0}
+.atlas-map-open{display:block;width:100%;padding:0;background:white;cursor:zoom-in}
+.atlas-map-open img{display:block;width:100%;height:auto}
+.atlas-current figcaption{display:flex;justify-content:space-between;gap:16px;padding:12px 0;font-size:12px;line-height:1.6;color:#4f6149}
+.atlas-current figcaption>span:last-child{text-align:right}
+.atlas-reading{display:grid;grid-template-columns:1fr 1fr;gap:7vw;margin:24px 0}
+.atlas-reading .eyebrow{font-size:11px;margin-bottom:12px}
+.atlas-reading p:not(.eyebrow){font-size:17px;line-height:1.7;margin:0}
+.atlas-note{font-size:14px;line-height:1.7;padding:18px 22px;background:#f4f3ed;border-left:3px solid #748561;margin:0}
+.atlas-note strong{font-weight:600;display:block;margin-bottom:4px}
+.atlas-footer{display:flex;justify-content:space-between;align-items:start;gap:32px;border-top:1px solid #b0bda8;margin-top:34px;padding-top:20px}
+.atlas-footer p{font-size:13px;line-height:1.7;max-width:680px;margin:0}
+.atlas-footer a{flex-shrink:0;padding-top:0;line-height:1.6}
+.atlas-dialog[data-slot=dialog-content]{width:96vw;max-width:1600px;height:94svh;border-radius:0;padding:20px;display:flex;flex-direction:column;gap:10px;background:#f4f3ed}
+.atlas-dialog-toolbar{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.atlas-dialog-toolbar [data-slot=dialog-title]{font:26px/1.2 Georgia,serif;margin:0}
+.atlas-dialog-toolbar>div{display:flex;gap:10px;flex-shrink:0}
+.atlas-dialog-toolbar button{background:#21392b;color:white;padding:12px 18px;min-height:44px;font-size:14px}
+.atlas-dialog [data-slot=dialog-description]{font-size:13px;color:#53644e;margin:0}
+.atlas-dialog-stage{flex:1;min-height:0;overflow:auto;background:#fff;overscroll-behavior:contain}
+.atlas-dialog-stage img{display:block;width:100%;height:100%;object-fit:contain}
+.atlas-dialog-stage.is-zoomed img{width:2400px;max-width:none;height:auto;object-fit:initial}
+.atlas-dialog-stage:focus-visible{outline:2px solid #637b48;outline-offset:2px}
+.analysis-jump-links{display:flex;flex-wrap:wrap;gap:10px 28px}
+.history-discovery-links{display:flex;flex-direction:column;align-items:start;gap:4px;flex-shrink:0}
+.assessment-connections .analysis-jump-links{gap:0 26px}
+@media(max-width:800px){.analysis-atlas{padding:54px 6vw}.atlas-intro,.atlas-reading{grid-template-columns:1fr;gap:24px}.atlas-intro>div>p:not(.eyebrow){font-size:17px}.atlas-groups{gap:8px}.atlas-groups button{padding:11px 14px;font-size:13px}.atlas-choices{gap:4px 20px}.atlas-map-heading{align-items:start;flex-direction:column;gap:10px}.atlas-current figcaption{flex-direction:column;gap:4px}.atlas-current figcaption>span:last-child{text-align:left}.atlas-footer{flex-direction:column;gap:16px}.atlas-note{padding:18px}.atlas-dialog[data-slot=dialog-content]{width:100vw;max-width:100vw;height:100svh;padding:14px}.atlas-dialog-toolbar{align-items:start;gap:12px}.atlas-dialog-toolbar [data-slot=dialog-title]{font-size:22px}.atlas-dialog-toolbar>div{gap:6px}.atlas-dialog-toolbar button{font-size:13px;padding:10px}.atlas-dialog-stage.is-zoomed img{width:1800px}}
+
+/* Historical evidence as a layer of ecological site analysis. */
+.history-study{padding:88px 6vw;background:#e9ede3;scroll-margin-top:32px}
+.history-study .history-intro{padding:0;display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:start;margin:0 0 56px}
+.history-intro h2{font-size:clamp(40px,5vw,72px);margin-bottom:0}
+.history-intro-copy p{font-size:18px;line-height:1.7;margin-bottom:18px}
+.history-method{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;border-top:1px solid #b8c4b2;padding:30px 0 65px}
+.history-method h3{font:30px/1.2 Georgia,serif;margin:12px 0}
+.history-method p:not(.eyebrow){font-size:16px;line-height:1.65;margin:0}
+.history-case-heading{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:end;margin-bottom:24px}
+.history-case-heading h3,.history-design h3{font:clamp(32px,3.5vw,48px)/1.15 Georgia,serif;letter-spacing:-1px;margin:0}
+.history-case-heading>p{font-size:17px;line-height:1.7;margin:0;max-width:580px}
+.history-study-status{padding:14px 18px;background:#f4f3ed;border-left:3px solid #687b55;font-size:14px;line-height:1.5;margin-bottom:24px}
+.history-evidence-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.history-evidence-grid figure{margin:0;background:var(--background);min-width:0}
+.history-evidence-grid img{display:block;width:100%;height:auto;aspect-ratio:1.06;object-fit:contain;background:white}
+.history-evidence-grid figcaption{padding:24px;display:block}
+.history-evidence-grid h4,.history-design h4{font:26px/1.2 Georgia,serif;margin:10px 0 16px}
+.history-evidence-grid figcaption>p:not(.eyebrow){font-size:15px;line-height:1.7}
+.history-evidence-grid .eyebrow{font-size:10px;letter-spacing:1.2px;line-height:1.7}
+.history-open-question{border-top:1px solid var(--border);padding-top:16px;margin-bottom:0;color:#53644e}
+.history-map-key{display:flex;flex-wrap:wrap;gap:14px 24px;margin:25px 0 12px;font-size:13px}
+.history-map-key span{display:flex;align-items:center;gap:8px}
+.history-map-key i{display:block;width:18px;height:4px;flex-shrink:0}
+.history-key-documented{background:#bd123f}.history-key-probable{background:#d87c00}.history-key-possible{background:#267bd1}.history-key-inferred{background:#7948b2}
+.history-map-note{font-size:12px;line-height:1.65;max-width:950px;color:#53644e}
+.history-design{padding:42px;margin-top:48px;background:#21392b;color:#f4f3ed}
+.history-design-heading{margin-bottom:34px}
+.history-design-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:35px}
+.history-design-grid p{font-size:16px;line-height:1.7;margin-bottom:0;color:#e1e7d9}
+.history-sources{border-top:1px solid #b8c4b2;border-bottom:1px solid #b8c4b2;margin:32px 0 16px}
+.history-sources summary{padding:20px 0;cursor:pointer;font-size:16px}
+.history-sources summary:focus-visible{outline:2px solid #637b48;outline-offset:4px}
+.history-sources>div{max-width:920px;padding:0 0 8px}
+.history-sources p{font-size:14px;line-height:1.7}
+.history-discovery{display:flex;align-items:center;justify-content:space-between;gap:32px;background:#e9ede3;padding:28px 32px;margin:28px 0 40px}
+.history-discovery h2{font-size:36px;letter-spacing:-1px;margin:8px 0 12px}
+.history-discovery p{line-height:1.6;margin-bottom:0;max-width:600px}
+.history-discovery .line-link{flex-shrink:0}
+@media(max-width:1000px){.history-evidence-grid{gap:16px}.history-evidence-grid figcaption{padding:18px}.history-evidence-grid h4{font-size:23px}.history-design{padding:32px}.history-discovery{align-items:start;flex-direction:column;gap:12px}}
+@media(max-width:750px){.history-study{padding:56px 6vw}.history-study .history-intro,.history-case-heading{grid-template-columns:1fr;gap:24px}.history-intro-copy p{font-size:17px}.history-method,.history-evidence-grid,.history-design-grid{grid-template-columns:1fr}.history-method{gap:28px;padding-bottom:48px}.history-evidence-grid{gap:28px}.history-evidence-grid figcaption{padding:24px}.history-evidence-grid h4{font-size:28px}.history-design{padding:28px 22px}.history-design-grid{gap:26px}.history-discovery{padding:24px}.history-discovery h2{font-size:32px}.history-map-key{gap:14px}.history-map-key span{width:100%}}
